@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-http-latency-bench",
+  "version": "1.0.0",
+  "description": "Concurrent Fetch Latency Benchmark (p50/p95/p99)",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-http-latency-bench": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-http-latency-bench"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
